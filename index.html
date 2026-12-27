@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>[Your Name] | Computer Science Portfolio</title>
+    <meta name="description" content="Portfolio of [Your Name], a Computer Science student and full stack developer based in Cambodia." />
+    <meta name="theme-color" content="#060b18" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="[Your Name] | Computer Science Portfolio" />
+    <meta property="og:description" content="Projects, skills and experience of a Computer Science student and developer." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+Khmer:wght@400;600;800&display=swap" rel="stylesheet" />
+    <script>
+      // Apply saved theme before first paint to avoid a flash
+      try { if ((localStorage.getItem('theme') || 'dark') === 'light') document.documentElement.classList.remove('dark') } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-slate-50 font-sans text-slate-800 antialiased dark:bg-[#060b18] dark:text-slate-200; }
+}
+@layer components {
+  .glass { @apply rounded-2xl border border-black/10 bg-white/70 backdrop-blur dark:border-white/10 dark:bg-white/5; }
+  .btn { @apply inline-flex items-center gap-2 rounded-xl px-5 py-2.5 font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accentDark dark:focus-visible:outline-accent; }
+  .btn-primary { @apply bg-accentDark text-white hover:brightness-110 dark:bg-accent dark:text-black; }
+  .btn-ghost { @apply border border-accentDark text-accentDark hover:bg-accentDark/10 dark:border-accent dark:text-accent dark:hover:bg-accent/10; }
+  .accent { @apply text-accentDark dark:text-accent; }
+  .section { @apply mx-auto max-w-5xl px-5 py-20; }
+  .h2 { @apply mb-10 text-3xl font-extrabold; }
+  .field { @apply w-full rounded-xl border border-black/10 bg-white/70 px-4 py-2.5 outline-none focus:border-accentDark dark:border-white/10 dark:bg-white/5 dark:focus:border-accent; }
+}
+
+/* Respect the OS "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float, .animate-scan, .animate-shimmer, .animate-spin-slow, .animate-pulse { animation: none !important; }
+}
